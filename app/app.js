@@ -10,6 +10,8 @@ var usersRouter = require('./app_server/routes/users');
 var travelRouter = require('./app_server/routes/travel');
 
 var app = express();
+require('./app_api/models/db');
+
 
 // view engine setup
 app.set('views', path.join(__dirname, 'app_server', 'views'));
