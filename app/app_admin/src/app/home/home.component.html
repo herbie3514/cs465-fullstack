@@ -1,0 +1,7 @@
+<div class="container mt-4">
+  <div *ngIf="!isLoggedIn()" class="alert alert-info">
+    <h4>Welcome to Travlr Getaways Administration</h4>
+    <p>Please <a routerLink="/login" class="alert-link">Log In</a> to manage travel packages.</p>
+  </div>
+  <app-trip-listing *ngIf="isLoggedIn()"></app-trip-listing>
+</div>
