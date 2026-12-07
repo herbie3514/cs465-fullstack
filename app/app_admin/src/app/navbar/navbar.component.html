@@ -1,0 +1,12 @@
+<nav class="navbar navbar-expand navbar-dark bg-dark mb-4">
+  <div class="container">
+    <a class="navbar-brand" routerLink="/">Travlr Getaways Admin</a>
+    <div class="navbar-nav me-auto">
+      <a class="nav-link" routerLink="/list-trips">Trips</a>
+    </div>
+    <div class="navbar-nav ms-auto">
+      <a class="nav-link" routerLink="/login" *ngIf="!isLoggedIn()">Log In</a>
+      <a class="nav-link" style="cursor: pointer;" (click)="onLogout()" *ngIf="isLoggedIn()">Log Out</a>
+    </div>
+  </div>
+</nav>
